@@ -32,11 +32,9 @@ Sistema para chefes de cozinha que vendem por encomenda. Calcula o custo de cada
 </p>
 <sub>Receitas, custo por ingrediente e cardápio do cliente, com dados fictícios.</sub>
 
-### Sistemas internos
+### Gestão da Qualidade (ISO 9001:2015)
 
-#### Gestão da Qualidade (ISO 9001:2015)
-
-Reúne documentos com revisão, não conformidades, auditorias, riscos e indicadores, com controle de acesso e histórico de alterações.
+Sistema interno que reúne documentos com revisão, não conformidades, auditorias, riscos e indicadores, com controle de acesso e histórico de alterações.
 
 `JavaScript` `Cloudflare Workers` `D1` `R2`
 
@@ -46,14 +44,6 @@ Reúne documentos com revisão, não conformidades, auditorias, riscos e indicad
 <img src="assets/qualidade-riscos.jpg" width="49%" alt="Riscos por processo, classificados em alto, médio e baixo. Empresa e dados fictícios.">
 </p>
 <sub>Não conformidades, procedimentos e riscos, com empresa e dados fictícios.</sub>
-
-#### Financeiro multiempresa
-
-Reúne contas a pagar e a receber, fluxo de caixa, aluguéis, comissões e resultado por empresa, com importação de relatórios do ERP.
-
-`JavaScript` `Cloudflare Workers` `D1`
-
-<sub>Código privado, por conter regras de negócio da empresa.</sub>
 
 ## Como eu trabalho
 
