@@ -19,6 +19,19 @@ App web de finanças para uso individual ou em casal: lançamentos, cartões e p
 </p>
 <sub>Resultado do ano, painel do mês e cartões, com dados fictícios.</sub>
 
+### Cozinha Chefe
+
+Sistema para chefes de cozinha que vendem por encomenda. Calcula o custo de cada receita, o CMV e o preço sugerido, publica o cardápio por link, recebe pedidos, controla o estoque e gera a lista de compras e a DRE. Também lê a foto da nota do mercado com IA. As contas têm testes automatizados, e cada conta só acessa os próprios dados.
+
+`TypeScript` `React` `Supabase` `PostgreSQL` `Cloudflare Pages` `Workers AI`
+
+<img src="assets/cozinha-receitas.jpg" width="100%" alt="Lista de receitas do Cozinha Chefe com custo, preço e CMV de cada uma. Dados fictícios.">
+<p>
+<img src="assets/cozinha-custo.jpg" width="49%" alt="Receita aberta com o custo de cada ingrediente. Dados fictícios.">
+<img src="assets/cozinha-cardapio.jpg" width="49%" alt="Cardápio de festas que o cliente abre pelo link. Dados fictícios.">
+</p>
+<sub>Receitas, custo por ingrediente e cardápio do cliente, com dados fictícios.</sub>
+
 ### Sistemas internos
 
 **Gestão da Qualidade (ISO 9001:2015)**<br>
