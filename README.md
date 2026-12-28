@@ -1,4 +1,4 @@
-<img src="assets/capa.svg" width="100%" alt="Thamyres Cavalcante. Finanças e qualidade que viram software.">
+<img src="assets/capa.svg" width="100%" alt="Thamyres Cavalcante. Gestão que conecta pessoas, números e processos.">
 
 Trabalho com **finanças e gestão da qualidade** em uma empresa de mídia exterior e sou formada em **Ciência da Computação** e em **Gestão Financeira**. Uso as duas formações para transformar planilhas e controles manuais em sistemas web para o dia a dia da empresa.
 
