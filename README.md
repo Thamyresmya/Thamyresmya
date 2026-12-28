@@ -13,7 +13,11 @@ App web de finanças para uso individual ou em casal: lançamentos, cartões e p
 `JavaScript` `Supabase` `PostgreSQL` `Cloudflare Pages` `GitHub Actions`
 
 <a href="https://financeiro-familiar-app.pages.dev"><img src="assets/financeiro-familiar.jpg" width="100%" alt="Tela de DRE do Financeiro Familiar, com receitas, despesas, resultado e gráfico mensal. Dados fictícios."></a>
-<sub>Tela de resultado do ano, com dados fictícios.</sub>
+<p>
+<img src="assets/painel.jpg" width="49%" alt="Painel do mês com entradas, saídas, saldo e investimentos. Dados fictícios.">
+<img src="assets/cartoes.jpg" width="49%" alt="Cartões de crédito com limite, fatura e vencimento. Dados fictícios.">
+</p>
+<sub>Resultado do ano, painel do mês e cartões, com dados fictícios.</sub>
 
 ### Sistemas internos
 
