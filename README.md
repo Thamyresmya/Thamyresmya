@@ -39,6 +39,13 @@ Reúne documentos com revisão, não conformidades, auditorias, riscos e indicad
 
 `JavaScript` `Cloudflare Workers` `D1` `R2`
 
+<img src="assets/qualidade-painel.jpg" width="100%" alt="Painel de não conformidades por situação, processo, mês e ano. Empresa e dados fictícios.">
+<p>
+<img src="assets/qualidade-procedimentos.jpg" width="49%" alt="Lista de procedimentos com revisão, situação e vencimento. Empresa e dados fictícios.">
+<img src="assets/qualidade-riscos.jpg" width="49%" alt="Riscos por processo, classificados em alto, médio e baixo. Empresa e dados fictícios.">
+</p>
+<sub>Não conformidades, procedimentos e riscos, com empresa e dados fictícios.</sub>
+
 **Financeiro multiempresa**<br>
 Reúne contas a pagar e a receber, fluxo de caixa, aluguéis, comissões e resultado por empresa, com importação de relatórios do ERP.
 
