@@ -1,4 +1,4 @@
-<img src="assets/capa.svg" width="100%" alt="Thamyres Cavalcante. Gestão que conecta pessoas, números e processos.">
+<img src="assets/capa-roxa.svg" width="100%" alt="Thamyres Cavalcante. Gestão que conecta pessoas, números e processos.">
 
 Trabalho com **finanças e gestão da qualidade** em uma empresa de mídia exterior e sou formada em **Ciência da Computação** e em **Gestão Financeira**. Uso as duas formações para transformar planilhas e controles manuais em sistemas web para o dia a dia da empresa.
 
@@ -38,10 +38,10 @@ Sistema interno que reúne documentos com revisão, não conformidades, auditori
 
 `JavaScript` `Cloudflare Workers` `D1` `R2`
 
-<img src="assets/qualidade-painel.jpg" width="100%" alt="Painel de não conformidades por situação, processo, mês e ano. Dados fictícios.">
+<img src="assets/qualidade-painel-roxa.jpg" width="100%" alt="Painel de não conformidades por situação, processo, mês e ano. Dados fictícios.">
 <p>
-<img src="assets/qualidade-procedimentos.jpg" width="49%" alt="Lista de procedimentos com revisão, situação e vencimento. Dados fictícios.">
-<img src="assets/qualidade-riscos.jpg" width="49%" alt="Riscos por processo, classificados em alto, médio e baixo. Dados fictícios.">
+<img src="assets/qualidade-procedimentos-roxa.jpg" width="49%" alt="Lista de procedimentos com revisão, situação e vencimento. Dados fictícios.">
+<img src="assets/qualidade-riscos-roxa.jpg" width="49%" alt="Riscos por processo, classificados em alto, médio e baixo. Dados fictícios.">
 </p>
 <sub>Não conformidades, procedimentos e riscos, com dados fictícios.</sub>
 
